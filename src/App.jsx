@@ -1,12 +1,10 @@
-import Landing from "./LandingPage/LandingPage";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import React from "react";
+import Landingpage from "./LandingPage/LandingPage";
 const App = () => {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Landing />} />
-      </Routes>
-    </BrowserRouter>
+    <div>
+      <Landingpage />
+    </div>
   );
 };
 

@@ -1,0 +1,16 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ :root {
+     --textcolour: #171717;
+     --background-color: #FFF;
+     --brand-color: #F47B20;
+     --smalltext-color: #666;
+     --jobcard-color: #A9C2D7;
+     --resourcescard-color: #EFF5FA;
+     --border-color: #E5E5E5;
+     --subscribe-color: #F58232;
+ }

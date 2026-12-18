@@ -1,0 +1,94 @@
+ .emph_holder {
+     width: 100%;
+     height: 10vh;
+     background-color: #FFF;
+     border-bottom: 1px solid #E5E5E5;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: center;
+     padding: 0 2%;
+     box-sizing: border-box;
+ }
+
+ .emph_brand {
+     width: 20%;
+     display: flex;
+     align-items: center;
+ }
+
+ .emph_brand_text {
+     color: #C8652D;
+     font-family: sans-serif;
+     font-size: 26px;
+     font-style: normal;
+     font-weight: 700;
+     margin: 0;
+ }
+
+ .emph_links {
+     width: 42%;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ .emph_link {
+     text-decoration: none;
+     white-space: nowrap;
+ }
+
+ .emph_link_text {
+     color: #171717;
+     font-family: sans-serif;
+     font-size: 15px;
+     font-style: normal;
+     font-weight: 600;
+     margin: 0;
+ }
+
+ .emph_company {
+     width: 24%;
+     display: flex;
+     flex-direction: row;
+     justify-content: flex-end;
+     align-items: center;
+     gap: 14px;
+ }
+
+ .emph_bell {
+     width: 22px;
+     height: 22px;
+ }
+
+ .emph_logo {
+     width: 40px;
+     height: 40px;
+     border-radius: 50%;
+     border: 1px solid #E5E5E5;
+     object-fit: cover;
+ }
+
+ .emph_company_text {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+ }
+
+ .emph_company_name {
+     color: #171717;
+     font-family: sans-serif;
+     font-size: 14px;
+     font-style: normal;
+     font-weight: 500;
+     margin: 0;
+ }
+
+ .emph_company_type {
+     color: #555555;
+     font-family: sans-serif;
+     font-size: 12px;
+     font-style: normal;
+     font-weight: 400;
+ }

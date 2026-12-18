@@ -1,0 +1,117 @@
+ .career_holder {
+     width: 100%;
+     height: 60vh;
+     background-color: #FFF;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: flex-start;
+     padding: 20px;
+     /* gap: 1rem; */
+
+ }
+
+ .career_above {
+     width: 65%;
+     height: 14%;
+     /* background-color: rgb(111, 0, 255); */
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: center;
+
+
+     p {
+         color: #202020;
+         font-family: sans-serif;
+         font-size: 24px;
+         font-style: normal;
+         font-weight: 700;
+         line-height: 33.6px;
+     }
+
+     span {
+
+         color: #934E1E;
+         font-family: sans-serif;
+         font-size: 14px;
+         font-style: normal;
+         font-weight: 600;
+         line-height: 22.4px
+     }
+ }
+
+ .seperate {
+     display: flex;
+     flex-direction: rows;
+     justify-content: center;
+     align-items: center;
+     background-color: #fff;
+     gap: 8px;
+
+ }
+
+ .career_card {
+     width: 100%;
+     height: 80%;
+     /* background-color: #8f0c0c; */
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ .job_prep {
+     width: 22%;
+     height: 85%;
+     background-color: #EFF5FA;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: flex-start;
+     border-radius: 8px;
+     /* gap: 2rem; */
+     border: 1px solid #E5E5E5;
+     flex-wrap: wrap;
+     padding: 12px;
+
+     &:hover {
+         background-color: #d2d4e2;
+     }
+
+
+     h2 {
+         color: #262626;
+         font-family: sans-serif;
+         font-size: 23px;
+         font-style: normal;
+         font-weight: 600;
+         margin-bottom: 3rem;
+     }
+
+     p {
+         color: #262626;
+         font-family: sans-serif;
+         font-size: 17px;
+         font-style: normal;
+         font-weight: 400;
+         line-height: 25px;
+
+     }
+
+     span {
+         color: #934E1E;
+         font-family: sans-serif;
+         font-size: 15px;
+         font-style: normal;
+         font-weight: 600;
+         /* background-color: #920606; */
+         display: flex;
+         flex-direction: row;
+         align-items: center;
+         gap: 10px;
+         margin-top: 1rem;
+
+     }
+
+ }

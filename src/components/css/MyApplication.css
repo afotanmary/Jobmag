@@ -1,0 +1,227 @@
+ .myapp_holder {
+     width: 100%;
+     height: 125vh;
+     background-color: #FFF;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: flex-start;
+     padding: 20px;
+     box-sizing: border-box;
+ }
+
+ .myapp_side {
+     width: 20%;
+     height: 95%;
+     /* background-color: #EFF5FA; */
+     border: 1px solid #E5E5E5;
+     border-radius: 6px;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     align-items: center;
+     padding: 14px 10px;
+     box-sizing: border-box;
+     gap: 2rem;
+
+ }
+
+ .myapp_profile {
+     width: 100%;
+     height: 13%;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     gap: 8px;
+     padding-left: 4px;
+
+     h2 {
+         color: #171717;
+         font-family: sans-serif;
+         font-size: 22px;
+         font-style: normal;
+         font-weight: 600;
+         margin: 0;
+     }
+
+     p {
+         color: #555555;
+         font-family: sans-serif;
+         font-size: 17px;
+         font-style: normal;
+         font-weight: 600;
+         margin: 0;
+     }
+ }
+
+ .myapp_menu {
+     width: 100%;
+     height: 80%;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+ }
+
+ .myapp_item {
+     width: 100%;
+     height: 12%;
+     background-color: #D9DDE2;
+     border: none;
+     border-radius: 4px;
+     padding-left: 10px;
+     color: #171717;
+     font-family: sans-serif;
+     font-size: 15px;
+     font-style: normal;
+     font-weight: 600;
+     text-align: left;
+     cursor: pointer;
+ }
+
+ .myapp_item_active {
+     background-color: #F58232;
+ }
+
+ .myapp_main {
+     width: 77%;
+     height: 100%;
+     background-color: #A9C2D7;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     align-items: center;
+     padding-bottom: 2.5%;
+     box-sizing: border-box;
+ }
+
+ .myapp_title {
+     width: 100%;
+     height: 7.5%;
+     color: #171717;
+     font-family: sans-serif;
+     font-size: 32px;
+     font-style: normal;
+     font-weight: 600;
+     margin: 0;
+ }
+
+ .myapp_tabs {
+     width: 94%;
+     height: 8.5%;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+ }
+
+ .myapp_tab {
+     width: 18%;
+     height: 80%;
+     background-color: #F4F4F6;
+     border: none;
+     border-radius: 4px;
+     color: #171717;
+     font-family: sans-serif;
+     font-size: 17px;
+     font-style: normal;
+     font-weight: 600;
+     cursor: pointer;
+     /* background-color: #6b28d6; */
+
+     &:hover {
+         background-color: #FAEBDF;
+     }
+ }
+
+ .myapp_tab_active {
+     width: 20%;
+     background-color: #F58232;
+
+     &:hover {
+         background-color: #F58232;
+     }
+ }
+
+ .myapp_list {
+     width: 94%;
+     height: 77%;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+ }
+
+ .myapp_card {
+     width: 100%;
+     height: 21%;
+     background-color: #FFF;
+     border: 1px solid #E5E5E5;
+     border-radius: 6px;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: flex-start;
+     padding: 2.5% 9% 0 2.5%;
+     box-sizing: border-box;
+
+     &:hover {
+         background-color: #EFF5FA;
+     }
+ }
+
+ .myapp_info {
+     height: 60%;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+
+     h3 {
+         color: #171717;
+         font-family: sans-serif;
+         font-size: 21px;
+         font-style: normal;
+         font-weight: 500;
+         margin: 0;
+     }
+
+     p {
+         color: #555555;
+         font-family: sans-serif;
+         font-size: 15px;
+         font-style: normal;
+         font-weight: 400;
+         margin: 0;
+     }
+ }
+
+ .myapp_badge {
+     width: 20%;
+     height: 28%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     border-radius: 20px;
+     font-family: sans-serif;
+     font-size: 13px;
+     font-style: normal;
+     font-weight: 600;
+ }
+
+ .myapp_pending {
+     height: 50%;
+     background-color: #FEEEE0;
+     border: 1px solid #8A3A12;
+     color: #7A3410;
+ }
+
+ .myapp_reviewed {
+     height: 50%;
+     background-color: #E8F2E8;
+     border: 1px solid #2C6B4A;
+     color: #245F3E;
+ }
+
+ .myapp_shortlisted {
+     height: 50%;
+     background-color: #E8EBEF;
+     border: 1px solid #3D5A80;
+     color: #2F4F73;
+ }

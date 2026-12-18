@@ -1,0 +1,137 @@
+.hero_holder {
+    width: 100%;
+    height: 65vh;
+    background-color: #F47B20;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero_wrapper {
+    width: 98%;
+    height: 75%;
+    /* background-color: #12f35d; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 1rem; */
+
+    h1 {
+        color: #202020;
+        font-family: sans-serif;
+        font-size: 48px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 67.2px;
+    }
+
+    p {
+        color: #202020;
+        font-family: sans-serif;
+        font-size: 19px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 26.6px;
+        margin-bottom: 1.5rem;
+    }
+
+}
+
+.image_holder {
+    width: 40%;
+    height: 80%;
+    background-color: #666;
+    border-radius: 8px;
+    border-radius: 1 px solid #E5E5E5;
+    margin-top: 2rem;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+        border-radius: 1 px solid #E5E5E5;
+    }
+}
+
+.hero_up {
+    width: 100%;
+    height: 30%;
+    background-color: #934E1E;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 6px;
+
+
+}
+
+.job_filter {
+    width: 45%;
+    height: 80%;
+    background-color: #fff;
+    border-radius: 6px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+
+    p {
+        color: #666;
+        font-family: sans-serif;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 23.8px;
+        margin-left: 17px;
+    }
+
+}
+
+.job_filter1 {
+    width: 30%;
+    height: 70%;
+    background-color: #fff;
+    border-radius: 6px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    p {
+        color: #666;
+        font-family: sans-serif;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 23.8px;
+        margin-left: 17px;
+    }
+
+}
+
+.job_filter2 {
+    width: 20%;
+    height: 70%;
+    background-color: #F47B20;
+    border-radius: 6px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    p {
+        color: #171717;
+        font-family: sans-serif;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 22.4px;
+        margin-left: 17px;
+
+    }
+
+}
